@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f7f2">
+  <meta name="description" content="Luyện thi tiếng Anh đầu vào HCMUTE với đề bám sát mẫu CFL HCM-UTE, đồng hồ 35 phút và giải thích bằng tiếng Việt.">
+  <title>Phòng luyện đề · Tiếng Anh đầu vào HCMUTE</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="questions.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main-content">Đến nội dung chính</a>
+  <header class="masthead">
+    <div class="shell masthead-inner">
+      <button class="wordmark" id="home-link" type="button" aria-label="Phòng luyện đề, về trang chủ">
+        <span class="mark" aria-hidden="true">Aa</span>
+        <span>Phòng luyện đề <small>TIẾNG ANH ĐẦU VÀO</small></span>
+      </button>
+      <span class="header-context">Ôn thi HCMUTE</span>
+    </div>
+  </header>
+
+  <main class="shell" id="main-content" tabindex="-1">
+    <section id="home-view" aria-labelledby="home-title">
+      <div class="hero">
+        <div class="hero-image" aria-hidden="true"></div>
+        <div class="hero-content">
+          <p class="hero-date"><span aria-hidden="true"></span> Ôn thi ngày 20/12/2026</p>
+          <h1 id="home-title" tabindex="-1">Thi thử tiếng Anh<br>đầu vào HCMUTE</h1>
+          <p>Làm quen với cấu trúc bài thi, luyện canh giờ và xem giải thích ngay sau khi nộp bài.</p>
+          <dl class="hero-stats">
+            <div><dt>35</dt><dd>phút</dd></div>
+            <div><dt id="hero-question-count">40</dt><dd>mục chấm điểm</dd></div>
+            <div><dt id="hero-section-count">6</dt><dd>phần thi</dd></div>
+          </dl>
+        </div>
+      </div>
+
+      <noscript><p class="panel">Hãy bật JavaScript trong trình duyệt để làm bài.</p></noscript>
+      <div class="home-grid">
+        <section class="panel choose-panel" aria-labelledby="choose-title">
+          <h2 id="choose-title">Chọn đề luyện tập</h2>
+          <p class="muted panel-intro">Đề 03–08 bám sát dạng bài trong PDF. Đồng hồ chạy khi bạn bắt đầu.</p>
+          <div id="set-picker" role="group" aria-labelledby="choose-title"></div>
+          <button class="button primary" id="start-exam" type="button" disabled>Bắt đầu làm bài</button>
+          <div class="home-note" id="resume-panel" hidden>
+            <p>Bạn có một bài đang làm. Đồng hồ vẫn chạy khi bạn rời trang.</p>
+            <button class="button secondary" id="resume-exam" type="button">Làm tiếp bài đang dở</button>
+          </div>
+          <div class="home-note" id="recent-panel" hidden>
+            <p id="recent-summary"></p>
+            <button class="text-button" id="recent-result" type="button">Xem kết quả gần nhất</button>
+          </div>
+        </section>
+        <section class="panel structure-panel" aria-labelledby="structure-title">
+          <h2 id="structure-title">Cấu trúc đề đã chọn</h2>
+          <ul class="structure" id="structure-list"></ul>
+        </section>
+      </div>
+
+      <details class="panel rules">
+        <summary>Quy định làm bài và cách tính điểm</summary>
+        <ul>
+          <li>Thời gian luyện tập là 35 phút cho toàn bài. Khi hết giờ, bài được nộp tự động.</li>
+          <li>Câu hỏi và lựa chọn được trộn khi dạng bài cho phép. Bạn có thể làm lại bao nhiêu lần tùy ý.</li>
+          <li>Mỗi mục có trọng số như nhau. Mốc luyện tập là 5/10, tương đương <span id="practice-threshold">20/40</span> mục đúng ở đề đã chọn.</li>
+          <li>Bạn có thể chuyển tab khi luyện. Bài đang làm và kết quả gần nhất được lưu trên trình duyệt này nếu có hỗ trợ.</li>
+        </ul>
+      </details>
+    </section>
+
+    <section id="exam-view" aria-labelledby="exam-title" hidden>
+      <div class="exam-header">
+        <div class="exam-topline">
+          <button class="text-button" id="exam-back" type="button">Về trang chọn đề</button>
+          <div class="timer"><span>Thời gian còn lại</span><time id="exam-timer" role="timer">35:00</time></div>
+        </div>
+        <h1 id="exam-title" tabindex="-1">Đang làm bài</h1>
+        <div class="progress-meta"><span>Tiến độ</span><span id="progress-label"></span></div>
+        <progress id="exam-progress" max="32" value="0" aria-label="Tiến độ làm bài"></progress>
+        <p id="exam-note" class="muted" role="status" hidden></p>
+      </div>
+
+      <div class="exam-layout">
+        <article class="panel question-panel">
+          <div class="question-topline">
+            <span id="section-name" class="section-tag"></span>
+            <span id="question-count" class="muted"></span>
+            <button id="flag-question" class="text-button flag-button" type="button" aria-pressed="false">Đánh dấu</button>
+          </div>
+          <p id="section-instructions" class="muted"></p>
+          <div class="reading-passage" id="reading-passage" lang="en" hidden></div>
+          <fieldset class="question-field">
+            <legend id="question-text" lang="en" tabindex="-1"></legend>
+            <div id="options"></div>
+          </fieldset>
+          <div class="question-controls">
+            <button class="button secondary" id="prev-question" type="button">Câu trước</button>
+            <button class="button primary" id="next-question" type="button">Câu tiếp theo</button>
+          </div>
+        </article>
+
+        <aside class="panel navigator" aria-labelledby="navigator-title">
+          <h2 id="navigator-title">Phiếu trả lời</h2>
+          <div id="question-nav"></div>
+          <div class="nav-key"><span><i class="key-answered"></i> Đã trả lời</span><span><i class="key-flagged"></i> Đánh dấu</span></div>
+          <button class="button primary" id="open-submit" type="button">Nộp bài</button>
+        </aside>
+      </div>
+    </section>
+
+    <section id="result-view" aria-labelledby="result-title" hidden>
+      <div class="result-grid">
+        <section class="panel result-overview">
+          <h1 id="result-title" tabindex="-1">Kết quả làm bài</h1>
+          <p class="result-number"><span id="score-value"></span><span class="muted"> / 10</span></p>
+          <p id="result-status"></p>
+          <p id="result-summary" class="muted"></p>
+          <div class="result-actions">
+            <button class="button primary" id="retry-exam" type="button">Làm lại đề này</button>
+            <button class="button secondary" id="result-home" type="button">Chọn đề khác</button>
+          </div>
+        </section>
+        <section class="panel section-score-panel" aria-labelledby="section-score-title">
+          <h2 id="section-score-title">Kết quả từng phần</h2>
+          <div id="section-scores"></div>
+        </section>
+      </div>
+      <section class="review" aria-labelledby="review-title">
+        <div class="review-header">
+          <h2 id="review-title">Xem lại đáp án</h2>
+          <label class="filter-label"><input type="checkbox" id="incorrect-only"> Chỉ hiện câu sai và câu bỏ trống</label>
+        </div>
+        <div id="review-list"></div>
+      </section>
+    </section>
+  </main>
+
+  <footer class="shell site-footer">
+    <span>Câu hỏi được biên soạn độc lập theo cấu trúc đề thi thử và bài thi mẫu của CFL HCM-UTE.</span>
+    <a href="https://cfl.hcmute.edu.vn/download-version/public/index.html" target="_blank" rel="noopener">Lịch thi của Trung tâm Ngoại ngữ HCMUTE</a>
+  </footer>
+
+  <dialog id="submit-dialog" aria-labelledby="submit-title" aria-describedby="submit-summary">
+    <h2 id="submit-title">Nộp bài thi thử?</h2>
+    <p id="submit-summary" class="muted"></p>
+    <div class="dialog-actions">
+      <button id="cancel-submit" class="button secondary" type="button" autofocus>Làm tiếp</button>
+      <button id="confirm-submit" class="button primary" type="button">Xác nhận nộp</button>
+    </div>
+  </dialog>
+</body>
+</html>
