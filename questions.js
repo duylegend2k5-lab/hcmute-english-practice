@@ -1111,5 +1111,165 @@ const practiceSets = [
                 { tokens: ['My room', 'is', 'not as', 'large', 'as', 'yours.'], explanation: 'So sánh không bằng dùng “not as + tính từ + as”. “Yours” thay cho “your room”.' }
             ]
         ]
+    },
+    {
+        title: 'Đề 09',
+        description: 'Buổi chụp ảnh đêm trong trường và quán cà phê dạy sửa xe đạp.',
+        format: 'cfl',
+        passages: {
+            2: {
+                title: 'The Clock Tower Photo',
+                paragraphs: [
+                    'Last Friday I went on a night walk with the college photography club. I usually take photos with my phone, so I was excited to hear that I could (1) ___ a camera from the club for the evening. I just had to give it back before I went home.',
+                    'We met outside the library at seven. It was already (2) ___, and the lights in the clock tower were on. In my first photo, each light looked like a long yellow line. Our group leader explained that I had moved the camera. She showed me how to hold it (3) ___ by resting my elbows on a low wall.',
+                    'It had rained that afternoon. On the way back, I noticed a pool of water on the (4) ___ near my feet. I could see the whole tower in it! I took a picture of the water just as a leaf fell into it. The next day I showed the photo to my brother. He wanted to (5) ___ why there was a giant leaf in the sky.'
+                ],
+                words: ['still', 'lend', 'ground', 'know', 'dark', 'borrow', 'bright']
+            },
+            3: {
+                title: 'The Bicycle Repair Café',
+                paragraphs: [
+                    'Once a month, on the first Sunday, the tables at the Hill Street Café look a little different. There are boxes of tools next to the cups of coffee. This is the day when people from our neighbourhood bring in their bicycles and learn to repair them.',
+                    'The café used to hold these events in the garden. One wet morning, everyone had to run inside with their bikes. The owner decided to move the repair sessions into the big room upstairs. We use that room even in summer now.',
+                    'I’m An, one of six volunteers. When people arrive, I give them a number. They can have a drink while they wait. When I call their number, they come over with their bike. We show them what to do and let them try it themselves. They must stay with their bikes until the work is done.',
+                    'It costs nothing to use our tools or get help. People only pay for new parts. We also have a box of used parts that anyone can take for free. Last month a boy found a red bell in the box. He rang it all the way down the street.',
+                    'In June, we started a short class for children. They learn to put air in their tyres and check their brakes. The class starts at ten and finishes at half past ten. Parents often stay to watch, and a few take notes too.'
+                ]
+            }
+        },
+        sections: [
+            [
+                { prompt: '“How ___ do the buses run after nine?” “Every half hour.”', options: ['often', 'long', 'far', 'much'], explanation: '“Every half hour” nghĩa là cứ nửa tiếng có một chuyến. Để hỏi tần suất, dùng “How often”.' },
+                { prompt: 'My first class on Mondays ___ at seven and ends at eight.', options: ['starts', 'start', 'starting', 'is start'], explanation: 'Lịch học cố định dùng hiện tại đơn. Chủ ngữ là “my first class” số ít nên cả “starts” và “ends” đều thêm “-s”.' },
+                { prompt: 'This pen is out of ink. Have you got ___ one?', options: ['another', 'other', 'others', 'an other'], explanation: '“Another one” chỉ một chiếc bút khác. “Another” được viết liền và đi với danh từ đếm được số ít.' },
+                { prompt: '“Why are you whispering?” “My roommate ___ in the next room.”', options: ['is sleeping', 'sleep', 'slept', 'are sleeping'], explanation: 'Người nói đang thì thầm vì bạn cùng phòng đang ngủ. Hiện tại tiếp diễn với “my roommate” dùng “is sleeping”.' },
+                { prompt: 'I found a blue jacket on this chair. Is it ___, Ben?', options: ['yours', 'your', 'you', 'yourself'], explanation: '“Yours” đứng một mình và thay cho “your jacket”. Nếu dùng “your”, cần có danh từ theo sau.' },
+                { prompt: 'When the lights went out last night, we ___ cards in the kitchen.', options: ['were playing', 'are playing', 'have played', 'was playing'], explanation: 'Lúc mất điện, cả nhóm đang chơi bài. Hành động đang diễn ra trong quá khứ với “we” dùng “were playing”.' },
+                { prompt: 'Of all the pictures in the exhibition, this one is the ___.', options: ['best', 'better', 'good', 'most good'], explanation: 'Cụm “of all the pictures” cho biết ta so sánh một bức với cả nhóm. Dạng so sánh nhất của “good” là “best”.' },
+                { prompt: 'My flatmate doesn’t mind ___ the dishes if I cook.', options: ['washing', 'wash', 'to wash', 'washed'], explanation: '“Don’t mind” hoặc “doesn’t mind” đi với động từ thêm “-ing”. Ở đây người bạn không ngại rửa bát.' },
+                { prompt: 'This box is too heavy for one person ___ alone.', options: ['to carry', 'carrying', 'carries', 'carry'], explanation: 'Mẫu “too + tính từ + for someone + to do something” diễn tả việc vượt quá khả năng của ai đó. Chiếc hộp nặng đến mức một người không thể tự bê.' },
+                { prompt: 'We’ve lived in this flat ___ we started college.', options: ['since', 'for', 'during', 'from'], explanation: '“Since” đứng trước mốc bắt đầu, ở đây là lúc vào đại học. “For” đi với một khoảng thời gian như “two years”.' }
+            ],
+            [
+                { prompt: 'My hands shook as I took the photo. The faces in it are too ___ to recognise.', options: ['blurred', 'sharp', 'pale', 'serious'], explanation: '“Blurred” nghĩa là mờ, không rõ nét. Tay người chụp bị rung nên khó nhận ra các khuôn mặt trong ảnh.' },
+                { prompt: 'Could you ___ me to bring my student card tomorrow? I’m afraid I’ll forget.', options: ['remind', 'remember', 'allow', 'invite'], explanation: '“Remind someone to do something” là nhắc ai làm gì. “Remember to do something” là tự nhớ làm việc đó.' },
+                { prompt: 'The bus ___ has gone up. I now pay £2 instead of £1.50 for each trip.', options: ['fare', 'route', 'speed', 'number'], explanation: '“Bus fare” là tiền vé xe buýt. Mỗi chuyến giờ tốn 2 bảng thay vì 1,50 bảng.' },
+                { prompt: 'We need your signature. Please ___ your name at the bottom of the form.', options: ['sign', 'spell', 'underline', 'repeat'], explanation: '“Signature” là chữ ký. “Sign your name” nghĩa là ký tên.' },
+                { prompt: 'The tyres on my bike need more air. Can I borrow your ___?', options: ['pump', 'bell', 'lock', 'helmet'], explanation: '“Pump” ở đây là cái bơm. Người nói cần bơm thêm hơi vào lốp xe đạp.' },
+                { prompt: 'If you don’t know what a word means, you can ___ the word in a dictionary.', options: ['look up', 'cross out', 'leave out', 'give up'], explanation: '“Look up a word” là tra một từ để biết nghĩa. Nếu thay “the word” bằng “it”, ta nói “look it up”.' },
+                { prompt: 'I could hardly hear the lecturer because of the ___ from the building work outside.', options: ['noise', 'dust', 'heat', 'smell'], explanation: '“Noise” là tiếng ồn. Cụm “could hardly hear” cho biết sinh viên gần như không nghe được giảng viên nói.' },
+                { prompt: 'These shoes are too ___. They squeeze my toes even when I loosen the laces.', options: ['tight', 'loose', 'soft', 'wide'], explanation: '“Tight” nghĩa là chật. Dù đã nới dây giày, người nói vẫn bị bó các ngón chân.' },
+                { prompt: 'We decided to ___ the bill equally, so we each paid half.', options: ['split', 'check', 'print', 'sign'], explanation: '“Split the bill equally” là chia đều tiền thanh toán. Ở đây mỗi người trả một nửa.' },
+                { prompt: 'At school I keep my books and bag in a metal ___. Only I have the key to its door.', options: ['locker', 'tray', 'shelf', 'basket'], explanation: '“Locker” là tủ cá nhân có khóa, thường dùng ở trường để cất sách vở và cặp.' }
+            ],
+            [
+                { answer: 'borrow', explanation: 'Người kể mượn máy ảnh của câu lạc bộ rồi trả lại trước khi về. Người đi mượn dùng “borrow”, còn người cho mượn dùng “lend”.' },
+                { answer: 'dark', explanation: 'Nhóm gặp nhau vào buổi tối, khi đèn trên tháp đồng hồ đã bật. “It was already dark” nghĩa là trời đã tối.' },
+                { answer: 'still', explanation: 'Máy bị rung khiến ánh đèn trong ảnh kéo thành vệt dài. “Hold it still” nghĩa là giữ yên máy ảnh.' },
+                { answer: 'ground', explanation: 'Cụm “near my feet” cho biết vũng nước ở ngay dưới chân người kể. “On the ground” nghĩa là trên mặt đất.' },
+                { answer: 'know', explanation: '“Wanted to know why” nghĩa là muốn biết vì sao. Nhìn ảnh, người xem thắc mắc tại sao lại có một chiếc lá khổng lồ trên trời.' }
+            ],
+            [
+                { prompt: 'The café holds a bicycle repair session every Sunday.', options: ['False', 'True'], explanation: 'Buổi sửa xe chỉ diễn ra vào Chủ nhật đầu tiên của mỗi tháng.' },
+                { prompt: 'The repair sessions take place indoors in summer.', options: ['True', 'False'], explanation: 'Sau lần gặp mưa, quán chuyển các buổi sửa xe lên phòng lớn ở tầng trên và dùng phòng đó cả vào mùa hè.' },
+                { prompt: 'Visitors can leave their bikes with the volunteers and come back later to collect them.', options: ['False', 'True'], explanation: 'Khách ở lại đến khi sửa xong và tự thực hành theo hướng dẫn của tình nguyện viên.' },
+                { prompt: 'A visitor who needs a bell can take a used one from the box without paying.', options: ['True', 'False'], explanation: 'Mọi người có thể lấy miễn phí phụ tùng đã qua sử dụng trong hộp. Cậu bé trong bài đã tìm thấy một chiếc chuông đỏ ở đó.' },
+                { prompt: 'The children’s class lasts thirty minutes.', options: ['True', 'False'], explanation: 'Lớp bắt đầu lúc 10 giờ và kết thúc lúc 10 giờ 30, nên kéo dài nửa tiếng.' }
+            ],
+            [
+                { prompt: '“___ umbrella is this?” “It’s Minh’s.”', answers: ['whose'], explanation: 'Câu trả lời “It’s Minh’s” cho biết chủ sở hữu. Dùng “Whose + danh từ” để hỏi vật đó của ai.' },
+                { prompt: 'The station is close enough to reach on ___. We can walk there in five minutes.', answers: ['foot'], explanation: '“On foot” nghĩa là đi bộ. Trong cụm này, “foot” luôn ở dạng số ít.' },
+                { prompt: 'Only three ___ the twenty students in my class wear glasses.', answers: ['of'], explanation: '“Three of the twenty students” nghĩa là ba trong số hai mươi sinh viên. Dùng “of” khi lấy một phần của nhóm đã xác định.' },
+                { prompt: 'This is the first time I’ve ever ___ (ride) an electric bike.', answers: ['ridden'], explanation: '“I’ve” là “I have”. Thì hiện tại hoàn thành cần quá khứ phân từ của “ride”, tức “ridden”. Dạng quá khứ đơn là “rode”.' },
+                { prompt: 'These are my keys. Where ___ yours? I can help you look for them.', answers: ['are'], explanation: '“Yours” ở đây thay cho “your keys”. Vì “keys” là số nhiều nên câu hỏi vị trí ở hiện tại dùng “Where are…?”.' }
+            ],
+            [
+                { tokens: ['How', 'much', 'did', 'you', 'pay', 'for', 'that camera?'], explanation: 'Để hỏi số tiền đã trả, dùng “How much did you pay for…?”. Sau “did”, động từ “pay” giữ nguyên mẫu.' },
+                { tokens: ['The girl', 'in', 'the red coat', 'is', 'my cousin.'], explanation: 'Cụm “in the red coat” bổ nghĩa cho “the girl”. Toàn bộ “The girl in the red coat” là chủ ngữ số ít của “is”.' },
+                { tokens: ['We', 'missed', 'the bus', 'because', 'we left', 'home late.'], explanation: 'Vế đầu nêu kết quả là lỡ xe. Sau “because” là mệnh đề giải thích nguyên nhân “we left home late”.' },
+                { tokens: ['Can', 'we', 'invite', 'Mai', 'and', 'Nam', 'to dinner?'], answers: ['Can we invite Nam and Mai to dinner?'], explanation: 'Sau “Can we” dùng động từ nguyên mẫu “invite”. Hai tên nối bằng “and” có thể đổi chỗ cho nhau.' },
+                { tokens: ['There', 'isn’t', 'enough', 'space', 'for', 'another desk.'], answers: ['There isn’t space enough for another desk.'], explanation: '“Space” mang nghĩa chỗ trống nên không đếm được và đi với “isn’t”. Cách nói thông dụng là “enough space”. “Space enough” cũng đúng nhưng ít gặp hơn.' }
+            ]
+        ]
+    },
+    {
+        title: 'Đề 10',
+        description: 'Một món quà sinh nhật ở lớp làm gốm và chuyến phà đi học từ đảo Pine.',
+        format: 'cfl',
+        passages: {
+            2: {
+                title: 'A Birthday Surprise at the Pottery Studio',
+                paragraphs: [
+                    'For my birthday, my sister Mai took me to a pottery class. At the door, our teacher, Ms Lee, gave me a long blue (1) ___ to wear over my clothes. By the end of the lesson, it was covered in little bits of clay. I was glad I had put it on!',
+                    'Mai and I each wanted to make a bowl. My piece of clay was so hard that I could hardly change its shape. I added a little water and worked the clay with my hands until it was (2) ___ enough to bend. Then the teacher showed me how to (3) ___ my thumb into the centre to make a hole.',
+                    'We made two small bowls and wrote our names on the (4) ___ of each one. You have to turn the bowls over to see the names. The teacher kept our work for two weeks to dry it and bake it in a special oven. When we went back to (5) ___ our bowls, we discovered that we had both made a food bowl for the same cat!'
+                ],
+                words: ['collect', 'rim', 'press', 'apron', 'bottom', 'pull', 'soft']
+            },
+            3: {
+                title: 'The Ferry to Pine Island',
+                paragraphs: [
+                    'About eighty people live on Pine Island. There is a small shop and a primary school, but the nearest secondary school is across the water in the town of Bellport. My brother and I travel there by ferry on school days. We know most of the other passengers by name.',
+                    'Our ferry leaves the island at a quarter past seven. The journey takes twenty minutes, and then we walk to school. The first lesson begins at eight. If the weather is good, we sometimes stop at the bakery on the way.',
+                    'On Saturday mornings the ferry is full of visitors coming from Bellport. Many bring bicycles to explore the island. A passenger ticket includes space for one bicycle, but there is only room for six bikes on each trip. Anyone bringing a bike must phone the ferry office the day before to book a space.',
+                    'The ferry also brings things that people on the island have ordered. Last week my mother bought a chair online. The captain left it at the island shop, where we collect all our large parcels. Mum and I carried it home together after school.',
+                    'In summer there is an extra ferry from the island to Bellport at nine in the evening. It gives visitors time to have dinner on the island. My aunt runs a little restaurant near the water and always keeps a copy of the ferry timetable by the door.'
+                ]
+            }
+        },
+        sections: [
+            [
+                { prompt: '“What ___ at the craft market yesterday?” “A pair of earrings.”', options: ['did you buy', 'you bought', 'did you bought', 'do you buy'], explanation: '“Yesterday” cho biết việc mua đã diễn ra trong quá khứ. Câu hỏi dùng “did + you + buy”, với “buy” ở dạng nguyên mẫu.' },
+                { prompt: 'Our teacher ___ us homework on Fridays. We usually have the weekend free.', options: ['hardly ever gives', 'gives hardly ever', 'hardly ever give', 'is hardly ever give'], explanation: '“Hardly ever” nghĩa là hầu như không bao giờ và thường đứng trước động từ thường. Chủ ngữ “our teacher” là số ít nên dùng “gives”.' },
+                { prompt: 'I have ___ free time before my next class, so we can get a coffee.', options: ['a little', 'a few', 'many', 'several'], explanation: '“Free time” là danh từ không đếm được. “A little free time” nghĩa là một chút thời gian rảnh, đủ để đi uống cà phê.' },
+                { prompt: 'The market is usually ___ on Saturdays than on Mondays.', options: ['busier', 'busiest', 'busy', 'more busier'], explanation: '“Than” cho biết cần so sánh hơn. Với “busy”, đổi “y” thành “i” rồi thêm “-er” để được “busier”. Không thêm “more” trước “busier”.' },
+                { prompt: 'Look at those black clouds! It ___ rain.', options: ['is going to', 'going to', 'is going', 'goes to'], explanation: 'Khi dự đoán dựa vào dấu hiệu trước mắt như mây đen, ta dùng “be going to + động từ”. Với “it”, động từ “be” là “is”.' },
+                { prompt: 'The sports centre opens ___ a quarter past six every morning.', options: ['at', 'on', 'in', 'to'], explanation: '“A quarter past six” là 6 giờ 15 phút. Để nói giờ mở cửa cụ thể, ta dùng giới từ “at”.' },
+                { prompt: 'My aunt taught ___ how to make a bowl out of clay.', options: ['me', 'I', 'my', 'mine'], explanation: 'Trong mẫu “teach someone how to do something”, người học là tân ngữ của “teach”. Đại từ tân ngữ tương ứng với “I” là “me”.' },
+                { prompt: 'You ___ bring a towel. The hotel provides one for each guest.', options: ['don’t have to', 'must', 'have to', 'mustn’t'], explanation: 'Khách sạn đã chuẩn bị khăn nên khách không cần mang theo. “Don’t have to” diễn tả điều không bắt buộc, còn “mustn’t” là bị cấm.' },
+                { prompt: 'We stopped at a roadside café ___ something to eat.', options: ['to get', 'get', 'got', 'to getting'], explanation: '“To get something to eat” trả lời cho câu hỏi vì sao nhóm dừng lại. Dùng “to + động từ nguyên mẫu” để chỉ mục đích.' },
+                { prompt: 'The woman ___ runs the island shop is my neighbour.', options: ['who', 'which', 'where', 'whose'], explanation: '“Who” thay cho “the woman” và làm chủ ngữ của “runs”. “Whose” chỉ sự sở hữu và cần danh từ theo sau trong cấu trúc này.' }
+            ],
+            [
+                { prompt: 'The label on the box says “___” because the cups inside can break easily.', options: ['Fragile', 'Frozen', 'Empty', 'Heavy'], explanation: '“Fragile” nghĩa là dễ vỡ. Nhãn này nhắc người vận chuyển nhẹ tay với hộp đựng cốc.' },
+                { prompt: 'I gave the cashier £10 for a £7 notebook. She gave me £3 in ___.', options: ['change', 'rent', 'tax', 'tips'], explanation: '“Change” ở đây là tiền thối lại. Đưa 10 bảng để mua quyển vở giá 7 bảng thì được trả lại 3 bảng.' },
+                { prompt: 'The ___ blew his whistle and showed one of the players a yellow card.', options: ['referee', 'coach', 'captain', 'goalkeeper'], explanation: '“Referee” là trọng tài, người có quyền thổi còi và rút thẻ phạt cầu thủ.' },
+                { prompt: 'I used to buy lunch every day. Now I bring food from home to ___ money.', options: ['save', 'earn', 'spend', 'raise'], explanation: '“Save money” là tiết kiệm tiền. Mang cơm từ nhà giúp người nói bớt chi tiền mua bữa trưa.' },
+                { prompt: 'The water is very ___ here. It only comes up to my knees.', options: ['shallow', 'deep', 'clear', 'warm'], explanation: '“Shallow” nghĩa là nông, cạn. Mực nước chỉ đến đầu gối cho biết độ sâu của nước.' },
+                { prompt: 'Please ___ your essays by Friday. You can email them to me or leave them on my desk.', options: ['hand in', 'read out', 'look up', 'give up'], explanation: '“Hand in” nghĩa là nộp bài. Giảng viên cho phép sinh viên gửi bài qua email hoặc để trên bàn.' },
+                { prompt: 'The teacher asked us to work in ___, so each student found one partner.', options: ['pairs', 'rows', 'shifts', 'circles'], explanation: '“Work in pairs” là làm việc theo cặp. Mỗi sinh viên tìm một bạn để cùng làm bài.' },
+                { prompt: 'I know how long the table is. Could you measure its ___ from one side to the other?', options: ['width', 'height', 'weight', 'length'], explanation: '“Width” là chiều rộng, đo từ bên này sang bên kia. Người hỏi đã biết chiều dài, tức “length”.' },
+                { prompt: 'The ferry was ___ by half an hour. It left at 9:30 instead of 9:00.', options: ['delayed', 'cancelled', 'repaired', 'replaced'], explanation: '“Be delayed by half an hour” nghĩa là bị trễ nửa tiếng. Phà vẫn khởi hành nên “cancelled” (bị hủy) không phù hợp.' },
+                { prompt: 'The actors will practise the whole play in costume at the final ___ before opening night.', options: ['rehearsal', 'interview', 'concert', 'lecture'], explanation: '“Rehearsal” là buổi tập dượt. Các diễn viên mặc trang phục biểu diễn để tập cả vở lần cuối trước đêm công diễn.' }
+            ],
+            [
+                { answer: 'apron', explanation: '“Apron” là tạp dề. Người kể mặc nó bên ngoài để đất sét không dính vào quần áo.' },
+                { answer: 'soft', explanation: 'Ban đầu đất sét rất cứng. Sau khi thêm nước và nhào, đất đã “soft enough to bend”, tức là đủ mềm để uốn.' },
+                { answer: 'press', explanation: 'Để tạo lỗ, người kể ấn ngón tay cái vào giữa khối đất. “Press” là ấn, còn “pull” là kéo.' },
+                { answer: 'bottom', explanation: 'Phải lật bát lên mới thấy tên, nên tên được viết ở đáy bát. “Bottom” nghĩa là phần đáy.' },
+                { answer: 'collect', explanation: 'Cô giáo giữ bát trong hai tuần để hong khô và nung. Hai chị em quay lại để lấy bát về, tức là “collect our bowls”.' }
+            ],
+            [
+                { prompt: 'The two children go to school in Bellport.', options: ['True', 'False'], explanation: 'Trường trung học gần nhất nằm ở Bellport. Cả hai đi phà đến đó vào những ngày đi học.' },
+                { prompt: 'The morning ferry reaches Bellport at a quarter to eight.', options: ['False', 'True'], explanation: 'Phà rời đảo lúc 7 giờ 15 và đi mất 20 phút, nên đến nơi lúc 7 giờ 35. “A quarter to eight” là 7 giờ 45.' },
+                { prompt: 'Passengers pay extra to take one bicycle on the ferry.', options: ['False', 'True'], explanation: 'Vé hành khách đã bao gồm chỗ cho một xe đạp. Khách cần đặt chỗ trước vì mỗi chuyến chỉ chở được sáu xe.' },
+                { prompt: 'The writer helped carry a new chair home from the island shop.', options: ['True', 'False'], explanation: 'Thuyền trưởng để chiếc ghế ở cửa hàng trên đảo. Sau giờ học, người kể cùng mẹ khiêng ghế về nhà.' },
+                { prompt: 'The extra summer ferry leaves Bellport at nine in the evening.', options: ['False', 'True'], explanation: 'Chuyến tăng cường lúc 9 giờ tối đi từ đảo Pine về Bellport. Nhận định đã đảo ngược chiều đi của phà.' }
+            ],
+            [
+                { prompt: 'The lesson lasts one hour. It runs from nine ___ ten.', answers: ['to', 'until', 'till'], explanation: '“From nine to ten” nghĩa là từ chín giờ đến mười giờ. “Until” và “till” cũng có thể chỉ thời điểm kết thúc.' },
+                { prompt: '“How ___ is your baby sister?” “She’s six months old.”', answers: ['old'], explanation: 'Dùng “How old” để hỏi tuổi. Em bé mới sáu tháng tuổi nên câu trả lời dùng “six months old”.' },
+                { prompt: 'Yesterday I ___ (choose) a blue bowl for my sister.', answers: ['chose'], explanation: '“Yesterday” cho biết cần dùng thì quá khứ đơn. “Choose” là động từ bất quy tắc có dạng quá khứ là “chose”.' },
+                { prompt: '“Did anyone go with the twins?” “No, they went all by ___.”', answers: ['themselves'], explanation: '“All by oneself” diễn tả việc tự làm một mình. Hai bạn đi mà không có ai đi cùng nên dùng đại từ phản thân của “they” là “themselves”.' },
+                { prompt: 'You’ve got the tickets, ___ you?', answers: ['haven’t'], explanation: '“You’ve got” là “you have got”. Để hỏi xác nhận sau câu khẳng định, dùng trợ động từ phủ định “haven’t” rồi đến “you”.' }
+            ],
+            [
+                { tokens: ['Which', 'of', 'these two bags', 'is', 'yours?'], explanation: '“Which of these two bags” hỏi chiếc nào trong hai chiếc túi. “Yours” thay cho “your bag”.' },
+                { tokens: ['My brother', 'is', 'learning', 'how', 'to make', 'a kite.'], explanation: '“Is learning” diễn tả việc đang học. Sau “how” dùng “to make” để nói rõ cách làm diều.' },
+                { tokens: ['I', 'would', 'like', 'a seat', 'by', 'the window.'], explanation: '“I would like” dùng để nêu mong muốn một cách lịch sự. Cụm “by the window” cho biết vị trí của ghế.' },
+                { tokens: ['Why', 'don’t', 'we', 'take', 'the next', 'ferry?'], explanation: 'Mẫu “Why don’t we + động từ nguyên mẫu” dùng để rủ ai cùng làm gì. Ở đây người nói đề nghị đi chuyến phà kế tiếp.' },
+                { tokens: ['It', 'takes', 'me', 'ten minutes', 'to walk', 'to school.'], explanation: 'Dùng “It takes + người + khoảng thời gian + to do something” để nói một người mất bao lâu để làm việc gì.' }
+            ]
+        ]
     }
 ];

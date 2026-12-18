@@ -1,6 +1,6 @@
 # Thi thử tiếng Anh đầu vào HCMUTE
 
-Web có tám đề luyện tập được biên soạn độc lập. Đề 01–02 có 32 câu trắc nghiệm theo cấu trúc thi thử tham khảo ban đầu. Đề 03–08 bám sát các dạng trong bài thi mẫu CFL HCM-UTE, với 40 mục chấm điểm mỗi đề.
+Web có 10 đề luyện tập được biên soạn độc lập. Đề 01–02 có 32 câu trắc nghiệm theo cấu trúc thi thử tham khảo ban đầu. Đề 03–10 bám sát các dạng trong bài thi mẫu CFL HCM-UTE, với 40 mục chấm điểm mỗi đề.
 
 Mỗi đề theo PDF có 10 Grammar, 10 Vocabulary, hai bài Reading (5 ô điền từ và 5 nhận định True/False) và 10 mục Writing (5 câu tự điền một từ và 5 câu sắp xếp từ). Có thể bấm hoặc kéo thả từ ở Reading 1, và bấm các mảnh từ theo thứ tự ở Writing 2.
 
